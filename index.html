@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Launch Checklist</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header>
+        <p class="eyebrow">Demo workspace</p>
+        <h1>Launch checklist</h1>
+        <p class="subtitle">A tiny project for demonstrating Briar review gates.</p>
+      </header>
+
+      <section class="summary" aria-label="Checklist summary">
+        <article class="metric">
+          <span>Ready</span>
+          <strong id="ready-count">0</strong>
+        </article>
+        <article class="metric">
+          <span>Remaining</span>
+          <strong id="remaining-count">0</strong>
+        </article>
+      </section>
+
+      <section class="checklist" aria-label="Launch checklist">
+        <label><input type="checkbox" checked /> Product copy approved</label>
+        <label><input type="checkbox" /> Final screenshots exported</label>
+        <label><input type="checkbox" /> Release notes reviewed</label>
+      </section>
+    </main>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
