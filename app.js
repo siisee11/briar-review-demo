@@ -10,5 +10,7 @@ function render() {
   document.querySelector("#remaining-count").textContent = String(counts.remaining);
 }
 
-document.addEventListener("change", render);
-render();
+if (typeof document !== "undefined") {
+  document.addEventListener("change", render);
+  render();
+}
