@@ -3,11 +3,18 @@ export function checklistCounts(items) {
   return { ready, remaining: items.length - ready };
 }
 
+export function checklistProgress(items) {
+  const { ready } = checklistCounts(items);
+  return `${ready} of ${items.length} items ready`;
+}
+
 function render() {
   const inputs = [...document.querySelectorAll('input[type="checkbox"]')];
-  const counts = checklistCounts(inputs.map((input) => input.checked));
+  const items = inputs.map((input) => input.checked);
+  const counts = checklistCounts(items);
   document.querySelector("#ready-count").textContent = String(counts.ready);
   document.querySelector("#remaining-count").textContent = String(counts.remaining);
+  document.querySelector("#checklist-progress").textContent = checklistProgress(items);
 }
 
 if (typeof document !== "undefined") {
